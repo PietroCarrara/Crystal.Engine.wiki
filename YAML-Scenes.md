@@ -137,7 +137,7 @@ entities:
         - "MonoGameLogo"
 
   # Camera to render scene. We also don't need,
-  # to name our entities although it doesn't hurt to.
+  # to name our entities, although it doesn't hurt to.
   -
     - *Position
     - *Camera
@@ -183,7 +183,7 @@ entities:
         - 0
 
   # Camera to render scene. We also don't need,
-  # to name our entities although it doesn't hurt to.
+  # to name our entities, although it doesn't hurt to.
   -
     - *Position
     - *Camera
