@@ -72,7 +72,7 @@ entities:
 
 The names and organization is completely arbitraty and up to you to decide any patterns, so use what fits you.
 
-Okay, if you've been running this code, you must be wondering why you're still getting the empty scene. That is because we haven't added any **Renderers** to the scene. Renderers are pretty similar to a system, except that instead of update the game state, they draw it. So let's add the `Crystal.ECS.Systems.Graphical.CameraSpriteRenderer`, that draws entities that have both a `Position` and a `Sprite` attached (which `logo` has!):
+Okay, if you've been running this code, you must be wondering why you're still getting the empty scene. That is because we haven't added any **Renderers** to the scene. Renderers are pretty similar to a system, except that instead of updating the game state, they render the game state. So let's add the `Crystal.ECS.Systems.Graphical.CameraSpriteRenderer`, that draws entities that have both a `Position` and a `Sprite` attached (which `logo` has!):
 ```yaml
 name: main
 
