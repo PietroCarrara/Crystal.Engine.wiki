@@ -136,7 +136,7 @@ entities:
       - *Resource :
         - "MonoGameLogo"
 
-  # Camera to render scene. We also don't need,
+  # Camera to render scene. We also don't need
   # to name our entities, although it doesn't hurt to.
   -
     - *Position
@@ -182,7 +182,7 @@ entities:
         - 0
         - 0
 
-  # Camera to render scene. We also don't need,
+  # Camera to render scene. We also don't need
   # to name our entities, although it doesn't hurt to.
   -
     - *Position
