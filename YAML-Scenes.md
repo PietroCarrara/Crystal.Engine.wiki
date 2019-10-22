@@ -38,7 +38,7 @@ entities:
 
 Yes, I know, its a bit verbose, but we will later see a trick to deal with this. For now, let's focus on the `logo` entity. An entity is just a list of components, and that is what we are doing: Instantiating objects that implement `IComponent` and attaching them to `logo`.
 
-If you look at the `Crystal.ECS.Components.Position` class, you'll see that there is a constructor in the form `Position(Vector2? pos = null)`. That means it is possible to instantiate a position without any parameters, and that's what we are doing right here.
+If you look at the `Crystal.ECS.Components.Position` class, you'll see that there is a constructor in the form `Position(Vector2? pos = null)`. This means it is possible to instantiate a position without any parameters, and that's what we are doing right here.
 
 Now, the same is not true for `Crystal.ECS.Components.Graphical.Sprite` class. It's constructor is in the form `Sprite(Texture2D texture, Vector2? origin = null)`. That means we have to provide _at least_ a Texture2D (which the type of our MonoGameLogo resource). We can reference our content using a `Resource` object, which takes as parameter the identifier of the resource (in this case, "MonoGameLogo").
 
