@@ -18,7 +18,7 @@ name: main
 resources:
   MonoGameLogo: "Sprites/mg"
 ```
-The resource is now accessbile through `scene.Resource<Sprite>("MonoGameLogo")`
+The resource is now accessbile through `scene.Resource<Texture2D>("MonoGameLogo")`
 
 Okay, we can now use this resource in our scene. The next step is to add a entity to hold this sprite:
 ```yaml
